@@ -3,6 +3,13 @@ export interface NavLinkItem {
   readonly href: string;
 }
 
+export interface SocialLinkItem {
+  readonly id: string;
+  readonly label: string;
+  readonly handle: string;
+  readonly href: string;
+}
+
 export interface StoryMetricItem {
   readonly value: string;
   readonly label: string;
@@ -73,6 +80,27 @@ export const SITE_DATA = {
     { label: '消費方式', href: '#pricing' },
     { label: '門市交通', href: '#visit' },
   ] as readonly NavLinkItem[],
+
+  socialLinks: [
+    {
+      id: 'facebook',
+      label: 'Facebook',
+      handle: '@BBQ039373552',
+      href: 'https://www.facebook.com/BBQ039373552/',
+    },
+    {
+      id: 'instagram',
+      label: 'Instagram',
+      handle: '@bbq039373552',
+      href: 'https://www.instagram.com/bbq039373552',
+    },
+    {
+      id: 'threads',
+      label: 'Threads',
+      handle: '@bbq039373552',
+      href: 'https://www.threads.com/@bbq039373552',
+    },
+  ] as readonly SocialLinkItem[],
 
   headerAction: {
     label: '電話訂位',

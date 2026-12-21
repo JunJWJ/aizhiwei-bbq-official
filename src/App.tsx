@@ -32,6 +32,7 @@ export const App: React.FC<Readonly<AppProps>> = ({ className = '' }) => {
         englishMark={SITE_DATA.brand.englishMark}
         chineseName={SITE_DATA.brand.chineseName}
         navigation={SITE_DATA.navigation}
+        socialLinks={SITE_DATA.socialLinks}
         actionLabel={SITE_DATA.headerAction.label}
         actionHref={SITE_DATA.headerAction.href}
         phoneDisplay={SITE_DATA.brand.phoneDisplay}
@@ -89,6 +90,7 @@ export const App: React.FC<Readonly<AppProps>> = ({ className = '' }) => {
           captionLeft={SITE_DATA.visit.captionLeft}
           captionRight={SITE_DATA.visit.captionRight}
           details={SITE_DATA.visit.details}
+          socialLinks={SITE_DATA.socialLinks}
           primaryCtaLabel={SITE_DATA.visit.primaryCta.label}
           primaryCtaHref={SITE_DATA.visit.primaryCta.href}
           secondaryCtaLabel={SITE_DATA.visit.secondaryCta.label}
@@ -106,6 +108,7 @@ export const App: React.FC<Readonly<AppProps>> = ({ className = '' }) => {
         chineseName={SITE_DATA.brand.chineseName}
         tagline={SITE_DATA.brand.tagline}
         navigation={SITE_DATA.navigation}
+        socialLinks={SITE_DATA.socialLinks}
         address={SITE_DATA.brand.address}
         phoneDisplay={SITE_DATA.brand.phoneDisplay}
         phoneHref={SITE_DATA.brand.phoneHref}

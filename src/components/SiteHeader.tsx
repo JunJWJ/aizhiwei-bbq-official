@@ -1,11 +1,12 @@
 import React from 'react';
-import type { NavLinkItem } from '../data/siteData';
+import type { NavLinkItem, SocialLinkItem } from '../data/siteData';
 import { useMobileMenu } from '../hooks/useMobileMenu';
 
 export interface SiteHeaderProps {
   readonly englishMark: string;
   readonly chineseName: string;
   readonly navigation: readonly NavLinkItem[];
+  readonly socialLinks: readonly SocialLinkItem[];
   readonly actionLabel: string;
   readonly actionHref: string;
   readonly phoneDisplay: string;
@@ -16,6 +17,7 @@ export const SiteHeader: React.FC<Readonly<SiteHeaderProps>> = ({
   englishMark,
   chineseName,
   navigation,
+  socialLinks,
   actionLabel,
   actionHref,
   phoneDisplay,
@@ -124,6 +126,21 @@ export const SiteHeader: React.FC<Readonly<SiteHeaderProps>> = ({
           </nav>
 
           <div className="border-t border-hairline-dark pt-6 flex flex-col gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+              {socialLinks.map((social) => (
+                <a
+                  key={social.id}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={close}
+                  className="mono-eyebrow text-warm-sesame/90 hover:text-ember-coral inline-flex items-center gap-1 transition-colors"
+                >
+                  <span>{social.label}</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              ))}
+            </div>
             <a
               href={actionHref}
               onClick={close}

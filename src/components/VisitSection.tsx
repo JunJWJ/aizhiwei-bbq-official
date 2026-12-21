@@ -1,5 +1,5 @@
 import React from 'react';
-import type { StoreDetailRow } from '../data/siteData';
+import type { StoreDetailRow, SocialLinkItem } from '../data/siteData';
 import { useCopyFeedback } from '../hooks/useCopyFeedback';
 
 export interface VisitSectionProps {
@@ -10,6 +10,7 @@ export interface VisitSectionProps {
   readonly captionLeft: string;
   readonly captionRight: string;
   readonly details: readonly StoreDetailRow[];
+  readonly socialLinks: readonly SocialLinkItem[];
   readonly primaryCtaLabel: string;
   readonly primaryCtaHref: string;
   readonly secondaryCtaLabel: string;
@@ -24,6 +25,7 @@ export const VisitSection: React.FC<Readonly<VisitSectionProps>> = ({
   captionLeft,
   captionRight,
   details,
+  socialLinks,
   primaryCtaLabel,
   primaryCtaHref,
   secondaryCtaLabel,
@@ -115,6 +117,31 @@ export const VisitSection: React.FC<Readonly<VisitSectionProps>> = ({
                 </div>
               );
             })}
+
+            <div className="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-baseline">
+              <dt className="sm:col-span-3 mono-eyebrow text-muted-umber">
+                官方社群
+              </dt>
+              <dd className="sm:col-span-9 flex flex-wrap items-center gap-x-6 gap-y-2.5">
+                {socialLinks.map((social) => (
+                  <a
+                    key={social.id}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="nav-underline inline-flex items-baseline gap-1.5 font-body text-[15px] font-medium text-charcoal-ink hover:text-gochujang-terracotta transition-colors duration-200"
+                  >
+                    <span>{social.label}</span>
+                    <span className="mono-eyebrow text-muted-umber normal-case tracking-[0.04em]">
+                      {social.handle}
+                    </span>
+                    <span aria-hidden="true" className="font-mono text-[13px]">
+                      ↗
+                    </span>
+                  </a>
+                ))}
+              </dd>
+            </div>
           </dl>
 
           <div className="flex flex-col sm:flex-row flex-wrap gap-4">

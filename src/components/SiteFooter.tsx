@@ -1,5 +1,5 @@
 import React from 'react';
-import type { NavLinkItem } from '../data/siteData';
+import type { NavLinkItem, SocialLinkItem } from '../data/siteData';
 
 export interface SiteFooterProps {
   readonly eyebrow: string;
@@ -11,6 +11,7 @@ export interface SiteFooterProps {
   readonly chineseName: string;
   readonly tagline: string;
   readonly navigation: readonly NavLinkItem[];
+  readonly socialLinks: readonly SocialLinkItem[];
   readonly address: string;
   readonly phoneDisplay: string;
   readonly phoneHref: string;
@@ -29,6 +30,7 @@ export const SiteFooter: React.FC<Readonly<SiteFooterProps>> = ({
   chineseName,
   tagline,
   navigation,
+  socialLinks,
   address,
   phoneDisplay,
   phoneHref,
@@ -66,9 +68,23 @@ export const SiteFooter: React.FC<Readonly<SiteFooterProps>> = ({
             <p className="font-display text-[24px] font-bold tracking-[-0.03em] text-warm-sesame mb-2">
               {englishMark} {chineseName}
             </p>
-            <p className="font-body text-[14.5px] text-warm-sesame/85">
+            <p className="font-body text-[14.5px] text-warm-sesame/85 mb-5">
               {tagline}
             </p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              {socialLinks.map((social) => (
+                <a
+                  key={social.id}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 mono-eyebrow text-warm-sesame/90 hover:text-charcoal-ink border-b border-hairline-accent hover:border-charcoal-ink pb-0.5 transition-colors"
+                >
+                  <span>{social.label}</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              ))}
+            </div>
           </div>
 
           <div className="lg:col-span-3 flex flex-col gap-2.5">
