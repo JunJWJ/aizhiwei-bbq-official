@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AIZHIWEI 愛知味自助式吃到飽燒烤店 | 宜蘭無煙火烤三吃</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "charcoal-ink": "#1c1b19",
+            "surface": "#fff8f6",
+            "surface-variant": "#f5ddd9",
+            "on-secondary-container": "#666461",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#3f484d",
+            "warm-sesame": "#ede0ca",
+            "background": "#fff8f6",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#400200",
+            "on-background": "#251916",
+            "on-secondary-fixed": "#1c1b19",
+            "on-surface-variant": "#58413d",
+            "outline": "#8c716c",
+            "secondary": "#605e5b",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#ffb4a7",
+            "gochujang-terracotta": "#a12d1d",
+            "surface-container": "#ffe9e5",
+            "on-primary": "#ffffff",
+            "tertiary": "#384146",
+            "deep-paper": "#dfcfba",
+            "secondary-fixed": "#e6e2de",
+            "primary-container": "#a12d1d",
+            "on-error-container": "#93000a",
+            "on-primary-fixed-variant": "#8a1c0e",
+            "tertiary-fixed-dim": "#bfc8ce",
+            "secondary-fixed-dim": "#cac6c2",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#3b2d2b",
+            "on-secondary-fixed-variant": "#484644",
+            "surface-bright": "#fff8f6",
+            "surface-tint": "#ab3423",
+            "inverse-primary": "#ffb4a7",
+            "tertiary-container": "#4f585e",
+            "inverse-on-surface": "#ffedea",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#fff0ee",
+            "surface-container-highest": "#f5ddd9",
+            "translucent-paper": "#f2e5cd",
+            "surface-dim": "#ecd5d1",
+            "outline-variant": "#e0bfba",
+            "primary": "#801408",
+            "secondary-container": "#e6e2de",
+            "muted-umber": "#5c5349",
+            "on-tertiary-container": "#c5ced4",
+            "on-tertiary-fixed": "#141d21",
+            "primary-fixed": "#ffdad4",
+            "soft-charcoal": "#2e2c29",
+            "on-surface": "#251916",
+            "surface-container-high": "#fbe3df",
+            "on-error": "#ffffff",
+            "brushed-steel": "#9fa8ae",
+            "on-primary-container": "#ffbeb2",
+            "tertiary-fixed": "#dbe4ea"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "16px",
+            "space-xs": "8px",
+            "gutter": "24px",
+            "space-lg": "48px",
+            "space-xl": "96px",
+            "space-md": "24px",
+            "margin": "40px"
+          },
+          "fontFamily": {
+            "label-mono": [
+              "\"IBM Plex Mono\", \"Noto Sans TC\""
+            ],
+            "headline-lg": [
+              "\"Bricolage Grotesque\", \"Noto Sans TC\""
+            ],
+            "display-lg": [
+              "\"Bricolage Grotesque\", \"Noto Sans TC\""
+            ],
+            "headline-md": [
+              "\"Bricolage Grotesque\", \"Noto Sans TC\""
+            ],
+            "body-base": [
+              "\"Noto Sans TC\""
+            ]
+          },
+          "fontSize": {
+            "label-mono": [
+              "11px",
+              {
+                "lineHeight": "1.4",
+                "letterSpacing": "0.12em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "56px",
+              {
+                "lineHeight": "1.02",
+                "letterSpacing": "-0.04em",
+                "fontWeight": "600"
+              }
+            ],
+            "display-lg": [
+              "96px",
+              {
+                "lineHeight": "0.92",
+                "letterSpacing": "-0.05em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-md": [
+              "32px",
+              {
+                "lineHeight": "1.15",
+                "letterSpacing": "-0.025em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-base": [
+              "16px",
+              {
+                "lineHeight": "1.7",
+                "letterSpacing": "0.01em",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .accordion-item[data-open="true"] .accordion-content {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+    .accordion-icon {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+    }
+    .accordion-item[data-open="true"] .accordion-icon {
+      transform: rotate(45deg);
+      color: #a12d1d;
+    }
+  </style>
+</head>
+<body class="bg-warm-sesame text-charcoal-ink font-body-base text-body-base antialiased selection:bg-gochujang-terracotta selection:text-on-primary">
+<!-- 1. Top Utility Strip -->
+<div class="w-full bg-charcoal-ink text-warm-sesame border-b border-soft-charcoal" id="top">
+<div class="max-w-7xl mx-auto px-6 md:px-10 py-2.5 flex flex-col sm:flex-row justify-between items-center gap-2">
+<p class="font-label-mono text-label-mono text-warm-sesame/90 tracking-widest">YILAN · 無煙火烤三吃自助吃到飽</p>
+<p class="font-label-mono text-label-mono text-warm-sesame/80">平日 12:00–15:00 · 17:00–00:00 ｜ 假日 12:00–00:00</p>
+</div>
+</div>
+<!-- 2. Sticky Navigation Header -->
+<header class="sticky top-0 w-full z-50 bg-translucent-paper/90 backdrop-blur-md border-b border-outline-variant">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-10 py-4">
+<a class="font-headline-md text-headline-md font-semibold text-charcoal-ink tracking-tight hover:text-gochujang-terracotta transition-colors duration-200" href="#top">
+        AIZHIWEI 愛知味
+      </a>
+<nav aria-label="主導覽列" class="hidden md:flex items-center gap-8">
+<a class="font-label-mono text-label-mono text-on-surface hover:text-gochujang-terracotta transition-colors duration-200" href="#story">品牌故事</a>
+<a class="font-label-mono text-label-mono text-on-surface hover:text-gochujang-terracotta transition-colors duration-200" href="#menu">必吃清單</a>
+<a class="font-label-mono text-label-mono text-on-surface hover:text-gochujang-terracotta transition-colors duration-200" href="#guide">消費方式</a>
+<a class="font-label-mono text-label-mono text-on-surface hover:text-gochujang-terracotta transition-colors duration-200" href="#visit">門市交通</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center font-label-mono text-label-mono text-gochujang-terracotta border-b border-gochujang-terracotta pb-0.5 hover:text-charcoal-ink hover:border-charcoal-ink transition-colors duration-200 active:-translate-y-px" href="tel:039373552">
+          電話訂位 ↗
+        </a>
+<button aria-label="開啟選單" class="md:hidden inline-flex items-center justify-center w-11 h-11 text-charcoal-ink hover:text-gochujang-terracotta transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-50 bg-charcoal-ink text-warm-sesame hidden flex-col justify-between p-6 md:hidden" id="mobile-drawer">
+<div class="flex justify-between items-center border-b border-soft-charcoal pb-4">
+<span class="font-headline-md text-headline-md text-warm-sesame">AIZHIWEI 愛知味</span>
+<button aria-label="關閉選單" class="w-11 h-11 inline-flex items-center justify-center text-warm-sesame" id="mobile-close-btn" type="button">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 py-8">
+<a class="mobile-nav-link font-headline-md text-headline-md text-warm-sesame hover:text-gochujang-terracotta transition-colors" href="#story">品牌故事</a>
+<a class="mobile-nav-link font-headline-md text-headline-md text-warm-sesame hover:text-gochujang-terracotta transition-colors" href="#menu">必吃清單</a>
+<a class="mobile-nav-link font-headline-md text-headline-md text-warm-sesame hover:text-gochujang-terracotta transition-colors" href="#guide">消費方式</a>
+<a class="mobile-nav-link font-headline-md text-headline-md text-warm-sesame hover:text-gochujang-terracotta transition-colors" href="#visit">門市交通</a>
+</nav>
+<div class="border-t border-soft-charcoal pt-6 flex flex-col gap-4">
+<a class="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-full bg-gochujang-terracotta text-on-primary font-label-mono text-label-mono" href="tel:039373552">
+        撥打電話訂位 (03) 937-3552 ↗
+      </a>
+<p class="font-label-mono text-label-mono text-warm-sesame/70">宜蘭縣宜蘭市環市東路二段 708 號</p>
+</div>
+</div>
+<main>
+<!-- 3. Hero Section -->
+<section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-12 pb-20 md:pt-20 md:pb-28">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+<!-- Left Column -->
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta mb-6 block">YILAN ALL-YOU-CAN-EAT BBQ</span>
+<h1 class="font-display-lg text-[52px] sm:text-[72px] lg:text-display-lg text-charcoal-ink leading-[0.95] tracking-[-0.04em] mb-8">
+            火烤三吃，<br/>
+<span class="text-gochujang-terracotta">澎湃開烤。</span>
+</h1>
+<p class="font-body-base text-body-base text-muted-umber max-w-lg mb-10">
+            在宜蘭深耕多年的寬敞無煙火烤殿堂，一桌盡享炭火燒烤、暖胃鍋物與豐盛熟食百匯。每日產地直送鮮烤生蠔無限供應，搭配嚴選原塊肉品與專屬免費大型停車場，讓親友聚餐、家庭圍爐從容開懷。
+          </p>
+<div class="flex flex-wrap items-center gap-6">
+<a class="inline-flex items-center justify-center min-h-[44px] px-8 py-3.5 rounded-full bg-charcoal-ink text-warm-sesame font-label-mono text-label-mono hover:bg-gochujang-terracotta hover:text-on-primary transition-colors duration-200 active:-translate-y-px" href="#menu">
+              探索必吃清單 ↘
+            </a>
+<span class="font-label-mono text-label-mono text-muted-umber">限時 120 分鐘 · 營業至深夜 00:00</span>
+</div>
+</div>
+<!-- Right Column -->
+<div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[540px]">
+<!-- Organic oval-cropped photograph -->
+<div class="overflow-hidden rounded-[48%] aspect-[4/5] border border-outline-variant bg-deep-paper">
+<img class="w-full h-full object-cover" data-alt="An editorial overhead photograph of a bustling smokeless Japanese-Taiwanese charcoal BBQ grill table in warm natural lighting. Fresh plump oysters in their shells, marbled beef slices, and king prawns sizzle over glowing embers. The visual palette harmonizes with warm sesame paper tones, deep charcoal ink, and rich gochujang terracotta accents, captured in a crisp minimalist culinary monograph style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSonfLFN8v4csEcm91A0HYU3UTNbSkw-E_yBl9O3cJEmC_XXJRfdnOtQFyMuIKlhBBM4nCr-hMZ4JcX00HC_gc70lG1sUpljP1Wj0hQ6OvQvwwbjcHEupydwSDulhrgAXAJipGRs4EdA09tnDAgj_cdc2wnVHW6WVK2VGZB0_B2SJwlO-XwkCfozBzZRK5uO-7LZnl9FtJmXuhxUV4c-61BobzRmowUhECCKCgEpi89CxeLUEh7tgJzue5b1gum4c"/>
+</div>
+<!-- Tilted circular Gochujang Terracotta editorial stamp -->
+<div class="absolute -top-4 -left-2 sm:-left-6 w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gochujang-terracotta text-on-primary flex flex-col items-center justify-center text-center p-3 -rotate-12 border border-on-primary/20">
+<span class="font-label-mono text-[10px] leading-tight tracking-widest">無煙燒烤</span>
+<span class="w-8 h-px bg-on-primary/40 my-1"></span>
+<span class="font-label-mono text-[10px] leading-tight tracking-widest">鮮烤生蠔</span>
+<span class="w-8 h-px bg-on-primary/40 my-1"></span>
+<span class="font-label-mono text-[10px] leading-tight tracking-widest">宜蘭老店</span>
+</div>
+<!-- Subtle numbered caption badge -->
+<div class="mt-4 flex items-center justify-between border-t border-outline-variant pt-3">
+<span class="font-label-mono text-label-mono text-charcoal-ink">01 鮮烤生蠔與嚴選肉品無限享用</span>
+<span class="font-label-mono text-label-mono text-muted-umber">YILAN · TAIWAN</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Brand Story Section -->
+<section class="w-full border-t border-outline-variant bg-warm-sesame" id="story">
+<div class="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Left: Tall editorial feast photograph -->
+<div class="lg:col-span-5">
+<div class="border border-outline-variant bg-deep-paper">
+<img class="w-full aspect-[3/4] object-cover" data-alt="A tall vertical editorial culinary photograph capturing a generous Taiwanese BBQ and hot pot feast spread on a dark wood table. Steaming ceramic hot pot broth, platters of fresh seafood, and grilled meats are arranged with minimalist restraint under soft warm directional lighting, evoking a tactile print monograph aesthetic in sesame paper and charcoal tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAamkIGGn1Pu5IONFWNhKeb6s3RaFnzlHsItkA8ktkygpKRuEZ6DiDCVPLPxNQjVRxGrG4H9OtKY8oT61CYKy-PCEEejzyDT7PrE7f4-AtsrCetRgR9-6KY0aOIjFFdo61ZgQWPcjynXv8kQZV1cFEkWfd0UnfQI-a0zxyaKQdqVgSNAhShkpaPsxUwxJ3Tpwof7ub2zR34401qrSo5uCcnvOf3Yj9mrPUEP-17fmkz4SDVUF2bwNU9Kpgb-LJ2ZfU"/>
+<div class="px-4 py-3 border-t border-outline-variant flex justify-between items-center">
+<span class="font-label-mono text-label-mono text-muted-umber">FIG. 01 — CONVIVIAL TABLE</span>
+<span class="font-label-mono text-label-mono text-charcoal-ink">火烤兩吃 · 熟食百匯</span>
+</div>
+</div>
+</div>
+<!-- Right: Centered narrative copy -->
+<div class="lg:col-span-7 flex flex-col justify-center">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta mb-4 block">THE AIZHIWEI WAY</span>
+<h2 class="font-headline-lg text-[36px] sm:text-headline-lg text-charcoal-ink mb-8">一桌火烤，三種滿足。</h2>
+<div class="space-y-5 text-muted-umber max-w-2xl mb-12">
+<p class="font-body-base text-body-base">
+                在宜蘭，聚餐的意義從不只是填飽肚子，而是讓每一位上桌的家人與朋友，都能找到自己最愛的那一道火候。愛知味以寬敞明亮的無煙燒烤空間為基底，打造「燒烤 × 火鍋 × 熟食百匯」三吃體驗，無論是偏好炭火焦香的老饕，還是喜愛熱湯暖胃的長輩與孩童，都能在同一張餐桌上盡興而歸。
+              </p>
+<p class="font-body-base text-body-base">
+                我們堅持每日補足鮮甜海味與原塊肉品，並設有專屬免費大型停車場，省去市區尋車位的煩惱。從正午十二點一路營業至深夜零時，讓宜蘭的每一次相聚，都能不疾不徐、大口過癮。
+              </p>
+</div>
+<!-- Hairline-topped 3-column key facts row -->
+<div class="grid grid-cols-3 gap-6 border-t border-outline-variant pt-8">
+<div>
+<div class="font-headline-md text-headline-md text-charcoal-ink mb-1">03 種享受</div>
+<div class="font-label-mono text-label-mono text-muted-umber">燒烤 · 鍋物 · 百匯</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-charcoal-ink mb-1">120 分鐘</div>
+<div class="font-label-mono text-label-mono text-muted-umber">從容無限暢食</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-gochujang-terracotta mb-1">00:00 打烊</div>
+<div class="font-label-mono text-label-mono text-muted-umber">深夜宵夜首選</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Signature Menu Highlights Section -->
+<section class="w-full border-t border-outline-variant bg-deep-paper/40" id="menu">
+<div class="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
+<!-- 12-column header -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-16 pb-8 border-b border-outline-variant">
+<div class="lg:col-span-8">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta mb-3 block">SIGNATURE HIGHLIGHTS</span>
+<h2 class="font-headline-lg text-[36px] sm:text-headline-lg text-charcoal-ink">四季生蠔，海陸無限。</h2>
+</div>
+<div class="lg:col-span-4 lg:text-right">
+<p class="font-body-base text-body-base text-muted-umber">四大主力餐區輪番補齊，海味鮮甜、肉汁飽滿、熟食熱炒與冰品飲品一應俱全。</p>
+</div>
+</div>
+<!-- Staggered 2-column offset editorial photo grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16 items-start">
+<!-- Pillar 01 -->
+<article class="group">
+<div class="relative overflow-hidden border border-outline-variant bg-warm-sesame">
+<img class="w-full aspect-[4/3] object-cover" data-alt="A sharp rectangular editorial photograph of plump fresh oysters roasting on a charcoal grill, glistening in their half-shells with natural juices bubbling. Minimalist high-contrast culinary styling with warm sesame and charcoal tones, no clutter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVVrlS9f20VBjKDpgnpDKCfuGivlGdIf_jQBfXOG_Fwg0d_UlbDcAJJNgq4-txP6hMuSevY__DGqdCTzSwaPEGmGxFi_fn8GHNSROVeycDpHe5et-kUZ7QbHe4Y4VtZeE2E9bLOj_cK_nKiC9hzWbTvDRBmfDq8T9T6SJrLkcDFicR26o4Pcxvj4mWmXboJBdsq4UxcFDMOZ-TCgj7vuuKjVAAwyQb811VvzgUZ5W4IohkP832lUGLHLPok8IIMMI"/>
+<span aria-hidden="true" class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-charcoal-ink text-warm-sesame flex items-center justify-center font-label-mono text-label-mono">↘</span>
+</div>
+<div class="border-t border-outline-variant mt-4 pt-4">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta block mb-2">01 / SEAFOOD</span>
+<h3 class="font-headline-md text-headline-md text-charcoal-ink mb-2">招牌鮮烤生蠔與時令海味</h3>
+<p class="font-label-mono text-label-mono text-muted-umber">產地鮮烤生蠔 · 鹽烤白蝦 · 鮮嫩蛤蜊 · 炭烤小卷</p>
+</div>
+</article>
+<!-- Pillar 02 (staggered offset) -->
+<article class="group md:mt-16">
+<div class="relative overflow-hidden border border-outline-variant bg-warm-sesame">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A sharp rectangular editorial photograph of thick-cut marbled beef steaks and seasoned pork belly slices arranged neatly on a dark slate platter beside a glowing grill. Crisp editorial lighting, warm sesame and terracotta accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhGJqc9UCapzBJtJZ4PiO4RNpTxhNRs1frkMMa5uCCPayjwuMBd5lATJwG1lmRKeq1Xs8YfJVK-D5Rmhho-h2kzLXtRE8GoiWpivVtnnxSAQzAF1uE-gtqiLIcSAFv9JyRxaikdYSvfySZT4jXyH0OpSUYLV6KnzP93V4wep4bIXZmaPn9VaWzuMgbVC7yrUF3mt1fZlC8Fn0wZZE_P2QWK1IaDK4lUZofQFbZvRrJivzGwFrNA7Vf3G1UJAf63dA"/>
+<span aria-hidden="true" class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-charcoal-ink text-warm-sesame flex items-center justify-center font-label-mono text-label-mono">↘</span>
+</div>
+<div class="border-t border-outline-variant mt-4 pt-4">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta block mb-2">02 / MEAT CUTS</span>
+<h3 class="font-headline-md text-headline-md text-charcoal-ink mb-2">嚴選原塊牛豬烤肉</h3>
+<p class="font-label-mono text-label-mono text-muted-umber">板腱牛排 · 秘製豬五花 · 帶骨牛小排 · 椒鹽松阪豬</p>
+</div>
+</article>
+<!-- Pillar 03 -->
+<article class="group">
+<div class="relative overflow-hidden border border-outline-variant bg-warm-sesame">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A sharp rectangular editorial photograph of a simmering Taiwanese hot pot filled with fresh local leafy greens, mushrooms, and handmade meatballs alongside classic braised buffet dishes. Warm atmospheric lighting, editorial monograph aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUmvUkcW7dGc6R3aXPtn2GMuVHjRiau2-dPK9hS5wfjBMp5oiejFm-kPFj3Do6E1d6DN8E9cjzi09X2veSf6y19r8sAcN54BU7JE4a3j4pv7RoVHVh6owwj9YS4tsJPLoiq9odrecb75wIY9YYSJ56B-lfye95N6vNSgUdU6O92rlEiXKbXn5R6PqO_di07FpzIQtCMlFsCBzB2k--TIWLq8l8wTQwsve3s4NCO0r5iXIFT5NFQUxheT1MmxnDaI4"/>
+<span aria-hidden="true" class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-charcoal-ink text-warm-sesame flex items-center justify-center font-label-mono text-label-mono">↘</span>
+</div>
+<div class="border-t border-outline-variant mt-4 pt-4">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta block mb-2">03 / HOT POT &amp; BUFFET</span>
+<h3 class="font-headline-md text-headline-md text-charcoal-ink mb-2">熟食百匯與在地小農鍋物</h3>
+<p class="font-label-mono text-label-mono text-muted-umber">精燉昆布高湯 · 宜蘭時蔬 · 古早味滷肉 · 熱炒熟食吧</p>
+</div>
+</article>
+<!-- Pillar 04 (staggered offset) -->
+<article class="group md:mt-16">
+<div class="relative overflow-hidden border border-outline-variant bg-warm-sesame">
+<img class="w-full aspect-[4/3] object-cover" data-alt="A sharp rectangular editorial photograph of artisanal ice cream scoops, chilled Taiwanese desserts, and frosty draft beer glasses on a clean counter. High-contrast minimalist food photography in warm sesame and terracotta hues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnU4eF1ey22g114ZpKRTh_LiAojHZbz4o-tdk2698cD69aJv2nqaLVmrG_4aPx8S3QaF4d_M2VWu3QX3thUaygCpfEXwTD-4sOULoEbp0Y4Dh2tFBXe9el_7lovC75KEu18WoA_YyUaJXOIIFgF51AUdtZVgtgdgWt8EQCYJZOJv-3AAJm9Yxid_QEKBHHG3p8-lgoo7XE2O5pJb5cfE88lNn4pIdZuaq9WGBuVNelK9fuvjvEKP7ZTj0ANC8sQdQ"/>
+<span aria-hidden="true" class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-charcoal-ink text-warm-sesame flex items-center justify-center font-label-mono text-label-mono">↘</span>
+</div>
+<div class="border-t border-outline-variant mt-4 pt-4">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta block mb-2">04 / DESSERT &amp; DRINKS</span>
+<h3 class="font-headline-md text-headline-md text-charcoal-ink mb-2">冰品甜點與暢飲吧台</h3>
+<p class="font-label-mono text-label-mono text-muted-umber">多款冰淇淋 · 手作甜品 · 無酒精特調 · 冰涼飲品無限</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. Pricing & Dining Guide Section -->
+<section class="w-full bg-charcoal-ink text-warm-sesame border-t border-soft-charcoal" id="guide">
+<div class="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Left Sticky Column (5 cols) -->
+<div class="lg:col-span-5 lg:sticky lg:top-28">
+<span class="font-label-mono text-label-mono text-primary-fixed-dim mb-4 block">DINING GUIDE</span>
+<h2 class="font-headline-lg text-[36px] sm:text-headline-lg text-warm-sesame mb-6">平實價位，大口過癮。</h2>
+<p class="font-body-base text-body-base text-warm-sesame/75 mb-8">
+              我們致力於提供透明且物超所值的吃到飽體驗。實際收費標準、孩童計價與節慶活動調整，均以門市現場公告為準，歡迎來電洽詢最新時段資訊。
+            </p>
+<!-- Structured Fee Overview List -->
+<div class="border-t border-soft-charcoal">
+<div class="flex justify-between items-baseline py-4 border-b border-soft-charcoal">
+<span class="font-label-mono text-label-mono text-warm-sesame/80">平日午餐 / 晚餐</span>
+<span class="font-body-base text-body-base text-warm-sesame">依門市現場公告價位為準</span>
+</div>
+<div class="flex justify-between items-baseline py-4 border-b border-soft-charcoal">
+<span class="font-label-mono text-label-mono text-warm-sesame/80">假日及國定假日全時段</span>
+<span class="font-body-base text-body-base text-warm-sesame">依門市現場公告價位為準</span>
+</div>
+<div class="flex justify-between items-baseline py-4 border-b border-soft-charcoal">
+<span class="font-label-mono text-label-mono text-warm-sesame/80">用餐時間限制</span>
+<span class="font-body-base text-body-base text-primary-fixed-dim">120 分鐘無限享用</span>
+</div>
+</div>
+</div>
+<!-- Right Column: 4-item hairline-divided accordion (7 cols) -->
+<div class="lg:col-span-7 border-t border-soft-charcoal">
+<!-- Item 01 -->
+<div class="accordion-item border-b border-soft-charcoal" data-open="true">
+<button class="accordion-trigger w-full py-6 flex justify-between items-center text-left gap-4 group" type="button">
+<span class="font-headline-md text-[22px] sm:text-[26px] text-warm-sesame group-hover:text-primary-fixed-dim transition-colors">01 用餐時間與補菜提醒</span>
+<span class="accordion-icon font-headline-md text-[28px] text-warm-sesame leading-none select-none">+</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner">
+<p class="font-body-base text-body-base text-warm-sesame/75 pb-6 pr-8">
+                    每次用餐時間為 120 分鐘，自入座開烤起算。自助吧台與鮮烤生蠔區皆有專人隨時巡視補菜，確保每一時段入座都能享用到新鮮充足的海陸食材；為響應珍惜食物，請依實際食量酌量夾取。
+                  </p>
+</div>
+</div>
+</div>
+<!-- Item 02 -->
+<div class="accordion-item border-b border-soft-charcoal" data-open="false">
+<button class="accordion-trigger w-full py-6 flex justify-between items-center text-left gap-4 group" type="button">
+<span class="font-headline-md text-[22px] sm:text-[26px] text-warm-sesame group-hover:text-primary-fixed-dim transition-colors">02 團體聚餐與訂位建議</span>
+<span class="accordion-icon font-headline-md text-[28px] text-warm-sesame leading-none select-none">+</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner">
+<p class="font-body-base text-body-base text-warm-sesame/75 pb-6 pr-8">
+                    店內備有多組寬敞大桌，非常適合家族聚會、公司尾牙或朋友慶生。週末假日及晚間熱門時段人潮較多，建議提前撥打訂位專線 (03) 937-3552 保留席位，10 人以上團體亦可來電由專人協助安排連桌。
+                  </p>
+</div>
+</div>
+</div>
+<!-- Item 03 -->
+<div class="accordion-item border-b border-soft-charcoal" data-open="false">
+<button class="accordion-trigger w-full py-6 flex justify-between items-center text-left gap-4 group" type="button">
+<span class="font-headline-md text-[22px] sm:text-[26px] text-warm-sesame group-hover:text-primary-fixed-dim transition-colors">03 專屬免費大型停車場</span>
+<span class="accordion-icon font-headline-md text-[28px] text-warm-sesame leading-none select-none">+</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner">
+<p class="font-body-base text-body-base text-warm-sesame/75 pb-6 pr-8">
+                    門市緊鄰環市東路二段，附設寬敞專屬免費大型停車場，無論是自駕轎車或團體遊覽車皆可輕鬆停放，讓外縣市旅客與在地鄉親都能無後顧之憂前來大快朵頤。
+                  </p>
+</div>
+</div>
+</div>
+<!-- Item 04 -->
+<div class="accordion-item border-b border-soft-charcoal" data-open="false">
+<button class="accordion-trigger w-full py-6 flex justify-between items-center text-left gap-4 group" type="button">
+<span class="font-headline-md text-[22px] sm:text-[26px] text-warm-sesame group-hover:text-primary-fixed-dim transition-colors">04 生啤酒暢飲與加價說明</span>
+<span class="accordion-icon font-headline-md text-[28px] text-warm-sesame leading-none select-none">+</span>
+</button>
+<div class="accordion-content">
+<div class="accordion-inner">
+<p class="font-body-base text-body-base text-warm-sesame/75 pb-6 pr-8">
+                    自助吧台已包含多款無酒精冷熱飲品無限暢飲；若需搭配冰涼生啤酒暢飲方案，可於入座時向服務人員洽詢加價升等。提醒您：未滿十八歲請勿飲酒，酒後不開車，安全有保障。
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Location & Visit Section -->
+<section class="w-full bg-warm-sesame border-t border-outline-variant" id="visit">
+<div class="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Left: Tall dining hall photograph & split caption (5 cols) -->
+<div class="lg:col-span-5 lg:sticky lg:top-28">
+<div class="border border-outline-variant bg-deep-paper">
+<img class="w-full aspect-[3/4] object-cover" data-alt="An architectural interior photograph of a spacious, warm, modern Taiwanese smokeless BBQ dining hall with clean wooden tables, overhead exhaust hoods, and inviting ambient lighting. Minimalist editorial composition in warm sesame and charcoal tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTNcaw_MgbTFQsB6TPoMLj44AuC3jH4YfMvwRkh7PtBBP1Vspv1b_e4LprN7ExJpGhdUgplmRlgSQNy_xlGPCu-BlowxAeZuHju1--WWDLRNiGGnQTz7H8ZWOjJ7c2ssuEF5e-sZgMx7qRKNc7AV2YSG7OQ2c-A_hdKP_GvW-kFRiK538hXbAErUqrVRM7MYtYWL0_3dkka7sK4xevggaCbPEZeiWm27Ea3qy9xs0-hBKc8QCKuy8mh_N2yMtyLl0"/>
+<div class="px-4 py-3 border-t border-outline-variant flex justify-between items-center">
+<span class="font-label-mono text-label-mono text-muted-umber">YILAN DINING HALL</span>
+<span class="font-label-mono text-label-mono text-charcoal-ink">免費大型停車場</span>
+</div>
+</div>
+</div>
+<!-- Right: Heading, structured hairline rows & pill buttons (7 cols) -->
+<div class="lg:col-span-7">
+<span class="font-label-mono text-label-mono text-gochujang-terracotta mb-4 block">VISIT US IN YILAN</span>
+<h2 class="font-headline-lg text-[36px] sm:text-headline-lg text-charcoal-ink mb-10">留一桌火候，等你入座。</h2>
+<div class="border-t border-outline-variant mb-10">
+<div class="py-5 border-b border-outline-variant grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+<span class="sm:col-span-3 font-label-mono text-label-mono text-muted-umber">門市地址</span>
+<span class="sm:col-span-9 font-body-base text-body-base text-charcoal-ink">宜蘭縣宜蘭市環市東路二段 708 號</span>
+</div>
+<div class="py-5 border-b border-outline-variant grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+<span class="sm:col-span-3 font-label-mono text-label-mono text-muted-umber">訂位專線</span>
+<a class="sm:col-span-9 font-headline-md text-[24px] text-gochujang-terracotta hover:text-charcoal-ink transition-colors" href="tel:039373552">(03) 937-3552</a>
+</div>
+<div class="py-5 border-b border-outline-variant grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+<span class="sm:col-span-3 font-label-mono text-label-mono text-muted-umber">營業時間</span>
+<div class="sm:col-span-9 font-body-base text-body-base text-charcoal-ink">
+<p>平日 12:00–15:00 · 17:00–00:00</p>
+<p>假日 12:00–00:00（全天無休）</p>
+</div>
+</div>
+<div class="py-5 border-b border-outline-variant grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+<span class="sm:col-span-3 font-label-mono text-label-mono text-muted-umber">停車資訊</span>
+<span class="sm:col-span-9 font-body-base text-body-base text-charcoal-ink">備有專屬免費大型停車場，團體自駕免煩惱</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center min-h-[44px] px-8 py-3.5 rounded-full bg-charcoal-ink text-warm-sesame font-label-mono text-label-mono hover:bg-gochujang-terracotta hover:text-on-primary transition-colors duration-200 active:-translate-y-px" href="tel:039373552">
+                撥打電話訂位 ↗
+              </a>
+<a class="inline-flex items-center justify-center min-h-[44px] px-8 py-3.5 rounded-full border border-charcoal-ink text-charcoal-ink font-label-mono text-label-mono hover:bg-charcoal-ink hover:text-warm-sesame transition-colors duration-200 active:-translate-y-px" href="https://maps.google.com/?q=宜蘭縣宜蘭市環市東路二段708號" rel="noopener noreferrer" target="_blank">
+                開啟 Google 地圖導航 ↗
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 8. Full-Bleed Editorial Footer -->
+<footer class="w-full bg-gochujang-terracotta text-on-primary">
+<div class="w-full max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24">
+<!-- Oversized two-tone closing slogan + contrast pill CTA -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-16 border-b border-on-primary/20">
+<h2 class="font-display-lg text-[44px] sm:text-[64px] lg:text-[76px] leading-[0.98] tracking-[-0.04em] text-on-primary">
+          揪好你的人，<br/>
+<span class="text-primary-fixed-dim">炭火我們備好。</span>
+</h2>
+<a class="inline-flex items-center justify-center self-start lg:self-end min-h-[44px] px-8 py-3.5 rounded-full bg-warm-sesame text-charcoal-ink font-label-mono text-label-mono hover:bg-charcoal-ink hover:text-warm-sesame transition-colors duration-200 active:-translate-y-px" href="tel:039373552">
+          立即電話訂位 ↗
+        </a>
+</div>
+<!-- Hairline-separated 4-column link/address row with circular back-to-top arrow button -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 py-12 border-b border-on-primary/20 items-start">
+<div class="lg:col-span-4">
+<p class="font-headline-md text-headline-md text-on-primary mb-2">AIZHIWEI 愛知味</p>
+<p class="font-body-base text-body-base text-on-primary/80">宜蘭無煙火烤三吃自助吃到飽</p>
+</div>
+<div class="lg:col-span-3 flex flex-col gap-2">
+<span class="font-label-mono text-label-mono text-on-primary/60 mb-1">NAVIGATION</span>
+<a class="font-body-base text-body-base text-on-primary/85 hover:text-on-primary transition-colors" href="#story">品牌故事</a>
+<a class="font-body-base text-body-base text-on-primary/85 hover:text-on-primary transition-colors" href="#menu">必吃清單</a>
+<a class="font-body-base text-body-base text-on-primary/85 hover:text-on-primary transition-colors" href="#guide">消費方式</a>
+<a class="font-body-base text-body-base text-on-primary/85 hover:text-on-primary transition-colors" href="#visit">門市交通</a>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-2">
+<span class="font-label-mono text-label-mono text-on-primary/60 mb-1">LOCATION &amp; CONTACT</span>
+<p class="font-body-base text-body-base text-on-primary/85">宜蘭縣宜蘭市環市東路二段 708 號</p>
+<a class="font-body-base text-body-base text-on-primary/85 hover:text-on-primary transition-colors" href="tel:039373552">(03) 937-3552</a>
+<p class="font-label-mono text-label-mono text-on-primary/70 mt-1">平日 12:00–15:00 · 17:00–00:00 ｜ 假日 12:00–00:00</p>
+</div>
+<div class="lg:col-span-1 flex lg:justify-end">
+<a aria-label="回到頂部" class="w-12 h-12 rounded-full border border-on-primary/40 flex items-center justify-center text-on-primary hover:bg-warm-sesame hover:text-charcoal-ink hover:border-warm-sesame transition-colors duration-200" href="#top">
+            ↑
+          </a>
+</div>
+</div>
+<!-- Fineprint bar -->
+<div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-label-mono text-label-mono text-on-primary/75">© 2025 愛知味自助式吃到飽燒烤店 Aizhiwei BBQ. All rights reserved.</p>
+<p class="font-label-mono text-label-mono text-on-primary/75">YILAN · TAIWAN</p>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile drawer toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileCloseBtn = document.getElementById('mobile-close-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    function openDrawer() {
+      mobileDrawer.classList.remove('hidden');
+      mobileDrawer.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+      mobileDrawer.classList.add('hidden');
+      mobileDrawer.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    mobileMenuBtn?.addEventListener('click', openDrawer);
+    mobileCloseBtn?.addEventListener('click', closeDrawer);
+    mobileNavLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+    // Accordion interaction
+    const accordionItems = document.querySelectorAll('.accordion-item');
+    accordionItems.forEach(item => {
+      const trigger = item.querySelector('.accordion-trigger');
+      trigger?.addEventListener('click', () => {
+        const isOpen = item.getAttribute('data-open') === 'true';
+        accordionItems.forEach(other => other.setAttribute('data-open', 'false'));
+        item.setAttribute('data-open', isOpen ? 'false' : 'true');
+      });
+    });
+  </script>
+</body></html>

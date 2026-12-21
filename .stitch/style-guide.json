@@ -1,0 +1,32 @@
+{
+  "projectId": "15797619027499400816",
+  "designSystemAssetId": "assets/d0decddd1bbd4f7083fe8f07d3edb55b",
+  "syncedFrom": ".stitch/designs/home-desktop.html",
+  "colors": {
+    "warm-sesame": "#ede0ca",
+    "translucent-paper": "#f2e5cd",
+    "deep-paper": "#dfcfba",
+    "charcoal-ink": "#1c1b19",
+    "soft-charcoal": "#2e2c29",
+    "gochujang-terracotta": "#a12d1d",
+    "muted-umber": "#5c5349",
+    "brushed-steel": "#9fa8ae"
+  },
+  "fontFamily": {
+    "display": ["Bricolage Grotesque", "Noto Sans TC"],
+    "body": ["Noto Sans TC"],
+    "mono": ["IBM Plex Mono", "Noto Sans TC"]
+  },
+  "spacing": {
+    "xs": "8px",
+    "sm": "16px",
+    "md": "24px",
+    "lg": "48px",
+    "xl": "96px"
+  },
+  "borderRadius": {
+    "DEFAULT": "0px",
+    "oval": "48%",
+    "pill": "999px"
+  }
+}

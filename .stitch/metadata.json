@@ -1,0 +1,23 @@
+{
+  "name": "projects/15797619027499400816",
+  "projectId": "15797619027499400816",
+  "title": "愛知味自助式吃到飽燒烤店官網",
+  "visibility": "PRIVATE",
+  "deviceType": "DESKTOP",
+  "designSystemAssetId": "assets/d0decddd1bbd4f7083fe8f07d3edb55b",
+  "Last Sync Time": "2026-12-21T12:46:15.281Z",
+  "screens": {
+    "home-desktop": {
+      "id": "fae3f870e831491eb8ca98bd0476f9d9",
+      "sourceScreen": "projects/15797619027499400816/screens/fae3f870e831491eb8ca98bd0476f9d9",
+      "width": 2560,
+      "height": 12804
+    },
+    "home-mobile": {
+      "id": "3c1cfa29d77d4c16a6d46eeaa638e421",
+      "sourceScreen": "projects/15797619027499400816/screens/3c1cfa29d77d4c16a6d46eeaa638e421",
+      "width": 780,
+      "height": 13886
+    }
+  }
+}

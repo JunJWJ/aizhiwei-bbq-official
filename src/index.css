@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primitive-paper: #ede0ca;
+    --primitive-paper-deep: #dfcfba;
+    --primitive-charcoal: #1c1b19;
+    --primitive-charcoal-soft: #2e2c29;
+    --primitive-gochujang: #a12d1d;
+    --primitive-steel: #9fa8ae;
+  }
+
+  html {
+    background-color: var(--primitive-paper);
+    color: var(--primitive-charcoal);
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primitive-gochujang);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .mono-eyebrow {
+    @apply font-mono text-[11px] font-medium uppercase tracking-[0.14em] leading-[1.4];
+  }
+
+  .nav-underline {
+    position: relative;
+  }
+
+  .nav-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 1px;
+    background-color: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .nav-underline:hover::after,
+  .nav-underline:focus-visible::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  .accordion-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .accordion-panel[data-open='true'] {
+    grid-template-rows: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
